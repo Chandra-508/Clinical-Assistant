@@ -1,0 +1,45 @@
+Doctor-Patient Consultation
+
+Patient Name: Rahul Sharma
+Age: 28
+Gender: Male
+Doctor: Dr. Ananya
+Date: 06 November 2026
+
+Doctor: Good morning. What brings you here today?
+
+Patient: Good morning, doctor. I have been having a fever and headache for the last three days.
+
+Doctor: Do you have any other symptoms?
+
+Patient: Yes, I feel tired, and sometimes I experience body pain.
+
+Doctor: Are you experiencing cough, cold, or breathing difficulties?
+
+Patient: No, doctor. I don't have a cough or breathing difficulties.
+
+Doctor: Have you measured your temperature?
+
+Patient: Yes. Yesterday evening it was around 101 degrees Fahrenheit.
+
+Doctor: Have you taken any medication?
+
+Patient: I took paracetamol yesterday. It reduced the fever temporarily.
+
+Doctor: Do you have any known medical conditions?
+
+Patient: No. I don't have any major medical conditions.
+
+Doctor: Do you have any known drug allergies?
+
+Patient: No known drug allergies.
+
+Doctor: Have you experienced these symptoms before?
+
+Patient: No, this is the first time.
+
+Doctor: Okay. I will review your symptoms and examination findings. We may need additional clinical assessment to understand the cause of your fever.
+
+Patient: Okay, doctor.
+
+Doctor: Thank you. We will document your symptoms and review the findings before deciding the next steps.
